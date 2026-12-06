@@ -1,0 +1,301 @@
+  
+  
+
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+
+    <title>Sahulat - Everyday Services</title>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="app.js"></script>
+
+  
+    <body>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container navbar">
+
+            <a href="#" class="logo">
+                <span class="logo-icon">S</span>
+                Sahulat
+            </a>
+
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#providers">Providers</a>
+                <a href="#bookings">My Bookings</a>
+            </nav>
+
+            <div class="nav-buttons">
+                <button class="login-btn">Login</button>
+                <button class="signup-btn">Get Started</button>
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+
+            <div class="hero-text">
+                <span class="tag">YOUR EVERYDAY HELPER</span>
+
+                <h1>
+                    Everyday Services,
+                    <span>Made Simple.</span>
+                </h1>
+
+                <p>
+                    Book trusted professionals for your home,
+                    health, education and everyday needs.
+                    All in one place with Sahulat.
+                </p>
+
+                <div class="search-box">
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="What service do you need?"
+                    >
+
+                    <button onclick="searchServices()">
+                        Search
+                    </button>
+                </div>
+
+                <div class="hero-info">
+                    <span>✓ Trusted Providers</span>
+                    <span>✓ Easy Booking</span>
+                    <span>✓ Secure & Simple</span>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="image-placeholder">
+                    <span><img src="pexels-house-1867187.jpg" alt=""></span>
+                    <h3>Welcome to Sahulat</h3>
+                    <p>Your home, your comfort.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- SERVICES SECTION -->
+    <section class="services section" id="services">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="tag">OUR SERVICES</span>
+                <h2>Everything You Need</h2>
+                <p>Discover services that make everyday life easier.</p>
+            </div>
+
+            <div class="service-grid">
+
+                <div class="service-card" onclick="showCategory('Home Services')">
+                    <div class="service-icon">🏠</div>
+                    <h3>Home Services</h3>
+                    <p>Plumbing, cleaning, electrical and more.</p>
+                    <a href="#providers">Explore Services →</a>
+                </div>
+
+                <div class="service-card" onclick="showCategory('Health')">
+                    <div class="service-icon">❤️</div>
+                    <h3>Health</h3>
+                    <p>Find doctors and book appointments.</p>
+                    <a href="#providers">Explore Services →</a>
+                </div>
+
+                <div class="service-card" onclick="showCategory('Bills & Top-ups')">
+                    <div class="service-icon">💳</div>
+                    <h3>Bills & Top-ups</h3>
+                    <p>Manage your everyday payments.</p>
+                    <a href="#providers">Explore Services →</a>
+                </div>
+
+                <div class="service-card" onclick="showCategory('Education')">
+                    <div class="service-icon">📚</div>
+                    <h3>Education</h3>
+                    <p>Find tutors and learning support.</p>
+                    <a href="#providers">Explore Services →</a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROVIDERS SECTION -->
+    <section class="providers section" id="providers">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="tag">OUR PROFESSIONALS</span>
+                <h2>Find Trusted Providers</h2>
+                <p>Choose the right professional for your needs.</p>
+
+      <section class="text-gray-600 body-font">
+  <div class="container px-5 py-24 mx-auto">
+    <div class="flex flex-wrap w-full mb-20">
+      <div class="lg:w-1/2 w-full mb-6 lg:mb-0">
+        <h1 class="sm:text-3xl text-2xl font-medium title-font mb-2 text-gray-900"></h1>
+        <div class="h-1 w-20 bg-green-500 rounded"></div>
+      </div>
+      <p class="lg:w-1/2 w-full leading-relaxed text-gray-500"></p>
+    </div>
+    <div class="flex flex-wrap -m-4">
+      <div class="xl:w-1/4 md:w-1/2 p-4">
+        <div class="bg-gray-100 p-6 rounded-lg">
+          <img class="h-50 rounded w-full object-cover object-center mb-6" src="istockphoto-2227906776-612x612.jpg" alt="content">
+          <h3 class="tracking-widest text-green-500 text-xs font-medium title-font"></h3>
+          <h2 class="text-lg text-gray-900 font-medium title-font mb-4">Plumber</h2>
+          <p class="leading-relaxed text-base">Fingerstache flexitarian street art 8-bit waistcoat. Distillery hexagon disrupt edison bulbche.</p>
+        </div>
+      </div>
+      <div class="xl:w-1/4 md:w-1/2 p-4">
+        <div class="bg-gray-100 p-6 rounded-lg">
+          <img class="h-50 rounded w-full object-cover object-center mb-6" src="doucter.jpg" alt="content">
+          <h3 class="tracking-widest text-green-500 text-xs font-medium title-font"></h3>
+          <h2 class="text-lg text-gray-900 font-medium title-font mb-4">Doucter</h2>
+          <p class="leading-relaxed text-base">Fingerstache flexitarian street art 8-bit waistcoat. Distillery hexagon disrupt edison bulbche.</p>
+        </div>
+      </div>
+      <div class="xl:w-1/4 md:w-1/2 p-4">
+        <div class="bg-gray-100 p-6 rounded-lg">
+          <img class="h-50 rounded w-full object-cover object-center mb-6" src="jarmoluk-electrician-2755683.jpg" alt="content">
+          <h3 class="tracking-widest text-green-500 text-xs font-medium title-font"></h3>
+          <h2 class="text-lg text-gray-900 font-medium title-font mb-4">Electricion</h2>
+          <p class="leading-relaxed text-base">Fingerstache flexitarian street art 8-bit waistcoat. Distillery hexagon disrupt edison bulbche.</p>
+        </div>
+      </div>
+      <div class="xl:w-1/4 md:w-1/2 p-4">
+        <div class="bg-gray-100 p-6 rounded-lg">
+          <img class="h-50 rounded w-full object-cover object-center mb-6" src="renkilde-cleaning-8660309.jpg" alt="content">
+          <h3 class="tracking-widest text-green-500 text-xs font-medium title-font"></h3>
+          <h2 class="text-lg text-gray-900 font-medium title-font mb-4">Cleaning</h2>
+          <p class="leading-relaxed text-base">Fingerstache flexitarian street art 8-bit waistcoat. Distillery hexagon disrupt edison bulbche.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>          
+            </div>
+
+            <div class="filter-area">
+
+                <select id="categoryFilter">
+                    <option value="">All Categories</option>
+                    <option value="Home Services">Home Services</option>
+                    <option value="Health">Health</option>
+                    <option value="Bills & Top-ups">Bills & Top-ups</option>
+                    <option value="Education">Education</option>
+                </select>
+
+                <input
+                    type="text"
+                    id="areaFilter"
+                    placeholder="Enter your area"
+                >
+
+                <button onclick="filterProviders()">Filter</button>
+
+            </div>
+
+            <div class="provider-grid" id="providerGrid">
+                <!-- Providers will load here using JavaScript -->
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MY BOOKINGS -->
+    <section class="bookings section" id="bookings">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="tag">YOUR ACTIVITY</span>
+                <h2>My Bookings</h2>
+                <p>Track your service bookings easily.</p>
+            </div>
+
+            <div id="bookingList" class="booking-list">
+                <p class="empty-message">No bookings yet. Book a service to get started!</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div>
+                <a href="#" class="logo footer-logo">
+                    <span class="logo-icon">S</span>
+                    Sahulat
+                </a>
+
+                <p>Your everyday services, all in one place.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#providers">Providers</a>
+            </div>
+
+            <div>
+                <h3>Contact</h3>
+                <p>Email: support@sahulat.example</p>
+                <p>Pakistan</p>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 Sahulat. All rights reserved.
+        </div>
+
+    </footer>
+
+
+
+    
+
+</body>
+</html>
+
+</body>
+</html>
